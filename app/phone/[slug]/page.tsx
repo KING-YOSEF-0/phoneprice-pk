@@ -3,6 +3,10 @@ import type { Phone } from "@/lib/types";
 import { formatPKR } from "@/lib/utils";
 import { notFound } from "next/navigation";
 
+export function generateStaticParams() {
+  return phones.map((phone: Phone) => ({ slug: phone.slug }));
+}
+
 export default async function PhonePage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const phone = (phones as Phone[]).find(p=>p.slug===slug);
