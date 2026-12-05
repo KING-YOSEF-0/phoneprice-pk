@@ -4,7 +4,7 @@
     "slug": "galaxy-s24-ultra-samsung",
     "brand": "Samsung",
     "name": "Galaxy S24 Ultra",
-    "imageUrl": "https://placehold.co/400x500/1e293b/ffffff?text=Galaxy%20S24%20Ultra",
+    "imageUrl": "https://via.placeholder.com/400x500/1e293b/ffffff?text=Galaxy%20S24%20Ultra",
     "pricePKR": 288000,
     "oldPrice": null,
     "ramOptions": [
@@ -36,7 +36,7 @@
     "slug": "galaxy-s24-samsung",
     "brand": "Samsung",
     "name": "Galaxy S24+",
-    "imageUrl": "https://placehold.co/400x500/1e293b/ffffff?text=Galaxy%20S24%2B",
+    "imageUrl": "https://via.placeholder.com/400x500/1e293b/ffffff?text=Galaxy%20S24%2B",
     "pricePKR": 422000,
     "oldPrice": 485000,
     "ramOptions": [
@@ -68,7 +68,7 @@
     "slug": "galaxy-s24-samsung",
     "brand": "Samsung",
     "name": "Galaxy S24",
-    "imageUrl": "https://placehold.co/400x500/1e293b/ffffff?text=Galaxy%20S24",
+    "imageUrl": "https://via.placeholder.com/400x500/1e293b/ffffff?text=Galaxy%20S24",
     "pricePKR": 291000,
     "oldPrice": null,
     "ramOptions": [
@@ -103,7 +103,7 @@
     "slug": "galaxy-a55-samsung",
     "brand": "Samsung",
     "name": "Galaxy A55",
-    "imageUrl": "https://placehold.co/400x500/1e293b/ffffff?text=Galaxy%20A55",
+    "imageUrl": "https://via.placeholder.com/400x500/1e293b/ffffff?text=Galaxy%20A55",
     "pricePKR": 466000,
     "oldPrice": null,
     "ramOptions": [
@@ -133,7 +133,7 @@
     "slug": "galaxy-a35-samsung",
     "brand": "Samsung",
     "name": "Galaxy A35",
-    "imageUrl": "https://placehold.co/400x500/1e293b/ffffff?text=Galaxy%20A35",
+    "imageUrl": "https://via.placeholder.com/400x500/1e293b/ffffff?text=Galaxy%20A35",
     "pricePKR": 303000,
     "oldPrice": 348000,
     "ramOptions": [
@@ -163,7 +163,7 @@
     "slug": "galaxy-a15-samsung",
     "brand": "Samsung",
     "name": "Galaxy A15",
-    "imageUrl": "https://placehold.co/400x500/1e293b/ffffff?text=Galaxy%20A15",
+    "imageUrl": "https://via.placeholder.com/400x500/1e293b/ffffff?text=Galaxy%20A15",
     "pricePKR": 210000,
     "oldPrice": null,
     "ramOptions": [
@@ -194,7 +194,7 @@
     "slug": "galaxy-z-fold5-samsung",
     "brand": "Samsung",
     "name": "Galaxy Z Fold5",
-    "imageUrl": "https://placehold.co/400x500/1e293b/ffffff?text=Galaxy%20Z%20Fold5",
+    "imageUrl": "https://via.placeholder.com/400x500/1e293b/ffffff?text=Galaxy%20Z%20Fold5",
     "pricePKR": 369000,
     "oldPrice": 424000,
     "ramOptions": [
@@ -224,7 +224,7 @@
     "slug": "galaxy-z-flip5-samsung",
     "brand": "Samsung",
     "name": "Galaxy Z Flip5",
-    "imageUrl": "https://placehold.co/400x500/1e293b/ffffff?text=Galaxy%20Z%20Flip5",
+    "imageUrl": "https://via.placeholder.com/400x500/1e293b/ffffff?text=Galaxy%20Z%20Flip5",
     "pricePKR": 488000,
     "oldPrice": null,
     "ramOptions": [
@@ -256,7 +256,7 @@
     "slug": "galaxy-m34-samsung",
     "brand": "Samsung",
     "name": "Galaxy M34",
-    "imageUrl": "https://placehold.co/400x500/1e293b/ffffff?text=Galaxy%20M34",
+    "imageUrl": "https://via.placeholder.com/400x500/1e293b/ffffff?text=Galaxy%20M34",
     "pricePKR": 442000,
     "oldPrice": 508000,
     "ramOptions": [
@@ -288,7 +288,7 @@
     "slug": "galaxy-m14-samsung",
     "brand": "Samsung",
     "name": "Galaxy M14",
-    "imageUrl": "https://placehold.co/400x500/1e293b/ffffff?text=Galaxy%20M14",
+    "imageUrl": "https://via.placeholder.com/400x500/1e293b/ffffff?text=Galaxy%20M14",
     "pricePKR": 203000,
     "oldPrice": null,
     "ramOptions": [
@@ -321,7 +321,7 @@
     "slug": "iphone-15-pro-max-apple",
     "brand": "Apple",
     "name": "iPhone 15 Pro Max",
-    "imageUrl": "https://placehold.co/400x500/1e293b/ffffff?text=iPhone%2015%20Pro%20Max",
+    "imageUrl": "https://via.placeholder.com/400x500/1e293b/ffffff?text=iPhone%2015%20Pro%20Max",
     "pricePKR": 286000,
     "oldPrice": 329000,
     "ramOptions": [
@@ -354,7 +354,7 @@
     "slug": "iphone-15-pro-apple",
     "brand": "Apple",
     "name": "iPhone 15 Pro",
-    "imageUrl": "https://placehold.co/400x500/1e293b/ffffff?text=iPhone%2015%20Pro",
+    "imageUrl": "https://via.placeholder.com/400x500/1e293b/ffffff?text=iPhone%2015%20Pro",
     "pricePKR": 188000,
     "oldPrice": null,
     "ramOptions": [
@@ -383,7 +383,7 @@
     "slug": "iphone-15-apple",
     "brand": "Apple",
     "name": "iPhone 15",
-    "imageUrl": "https://placehold.co/400x500/1e293b/ffffff?text=iPhone%2015",
+    "imageUrl": "https://via.placeholder.com/400x500/1e293b/ffffff?text=iPhone%2015",
     "pricePKR": 445000,
     "oldPrice": null,
     "ramOptions": [
@@ -415,7 +415,7 @@
     "slug": "iphone-14-pro-max-apple",
     "brand": "Apple",
     "name": "iPhone 14 Pro Max",
-    "imageUrl": "https://placehold.co/400x500/1e293b/ffffff?text=iPhone%2014%20Pro%20Max",
+    "imageUrl": "https://via.placeholder.com/400x500/1e293b/ffffff?text=iPhone%2014%20Pro%20Max",
     "pricePKR": 346000,
     "oldPrice": null,
     "ramOptions": [
@@ -448,7 +448,7 @@
     "slug": "iphone-14-apple",
     "brand": "Apple",
     "name": "iPhone 14",
-    "imageUrl": "https://placehold.co/400x500/1e293b/ffffff?text=iPhone%2014",
+    "imageUrl": "https://via.placeholder.com/400x500/1e293b/ffffff?text=iPhone%2014",
     "pricePKR": 72000,
     "oldPrice": 83000,
     "ramOptions": [
@@ -482,7 +482,7 @@
     "slug": "iphone-13-apple",
     "brand": "Apple",
     "name": "iPhone 13",
-    "imageUrl": "https://placehold.co/400x500/1e293b/ffffff?text=iPhone%2013",
+    "imageUrl": "https://via.placeholder.com/400x500/1e293b/ffffff?text=iPhone%2013",
     "pricePKR": 118000,
     "oldPrice": 136000,
     "ramOptions": [
@@ -514,7 +514,7 @@
     "slug": "iphone-se-2022-apple",
     "brand": "Apple",
     "name": "iPhone SE 2022",
-    "imageUrl": "https://placehold.co/400x500/1e293b/ffffff?text=iPhone%20SE%202022",
+    "imageUrl": "https://via.placeholder.com/400x500/1e293b/ffffff?text=iPhone%20SE%202022",
     "pricePKR": 26000,
     "oldPrice": null,
     "ramOptions": [
@@ -545,7 +545,7 @@
     "slug": "iphone-12-apple",
     "brand": "Apple",
     "name": "iPhone 12",
-    "imageUrl": "https://placehold.co/400x500/1e293b/ffffff?text=iPhone%2012",
+    "imageUrl": "https://via.placeholder.com/400x500/1e293b/ffffff?text=iPhone%2012",
     "pricePKR": 168000,
     "oldPrice": null,
     "ramOptions": [
@@ -579,7 +579,7 @@
     "slug": "xiaomi-14-ultra-xiaomi",
     "brand": "Xiaomi",
     "name": "Xiaomi 14 Ultra",
-    "imageUrl": "https://placehold.co/400x500/1e293b/ffffff?text=Xiaomi%2014%20Ultra",
+    "imageUrl": "https://via.placeholder.com/400x500/1e293b/ffffff?text=Xiaomi%2014%20Ultra",
     "pricePKR": 233000,
     "oldPrice": 268000,
     "ramOptions": [
@@ -613,7 +613,7 @@
     "slug": "xiaomi-14-xiaomi",
     "brand": "Xiaomi",
     "name": "Xiaomi 14",
-    "imageUrl": "https://placehold.co/400x500/1e293b/ffffff?text=Xiaomi%2014",
+    "imageUrl": "https://via.placeholder.com/400x500/1e293b/ffffff?text=Xiaomi%2014",
     "pricePKR": 103000,
     "oldPrice": null,
     "ramOptions": [
@@ -646,7 +646,7 @@
     "slug": "redmi-note-13-pro-xiaomi",
     "brand": "Xiaomi",
     "name": "Redmi Note 13 Pro+",
-    "imageUrl": "https://placehold.co/400x500/1e293b/ffffff?text=Redmi%20Note%2013%20Pro%2B",
+    "imageUrl": "https://via.placeholder.com/400x500/1e293b/ffffff?text=Redmi%20Note%2013%20Pro%2B",
     "pricePKR": 488000,
     "oldPrice": 561000,
     "ramOptions": [
@@ -677,7 +677,7 @@
     "slug": "redmi-note-13-xiaomi",
     "brand": "Xiaomi",
     "name": "Redmi Note 13",
-    "imageUrl": "https://placehold.co/400x500/1e293b/ffffff?text=Redmi%20Note%2013",
+    "imageUrl": "https://via.placeholder.com/400x500/1e293b/ffffff?text=Redmi%20Note%2013",
     "pricePKR": 151000,
     "oldPrice": 174000,
     "ramOptions": [
@@ -712,7 +712,7 @@
     "slug": "redmi-13c-xiaomi",
     "brand": "Xiaomi",
     "name": "Redmi 13C",
-    "imageUrl": "https://placehold.co/400x500/1e293b/ffffff?text=Redmi%2013C",
+    "imageUrl": "https://via.placeholder.com/400x500/1e293b/ffffff?text=Redmi%2013C",
     "pricePKR": 313000,
     "oldPrice": 360000,
     "ramOptions": [
@@ -744,7 +744,7 @@
     "slug": "poco-x6-pro-xiaomi",
     "brand": "Xiaomi",
     "name": "POCO X6 Pro",
-    "imageUrl": "https://placehold.co/400x500/1e293b/ffffff?text=POCO%20X6%20Pro",
+    "imageUrl": "https://via.placeholder.com/400x500/1e293b/ffffff?text=POCO%20X6%20Pro",
     "pricePKR": 222000,
     "oldPrice": 255000,
     "ramOptions": [
@@ -777,7 +777,7 @@
     "slug": "poco-f5-xiaomi",
     "brand": "Xiaomi",
     "name": "POCO F5",
-    "imageUrl": "https://placehold.co/400x500/1e293b/ffffff?text=POCO%20F5",
+    "imageUrl": "https://via.placeholder.com/400x500/1e293b/ffffff?text=POCO%20F5",
     "pricePKR": 89000,
     "oldPrice": null,
     "ramOptions": [
@@ -809,7 +809,7 @@
     "slug": "poco-m6-pro-xiaomi",
     "brand": "Xiaomi",
     "name": "POCO M6 Pro",
-    "imageUrl": "https://placehold.co/400x500/1e293b/ffffff?text=POCO%20M6%20Pro",
+    "imageUrl": "https://via.placeholder.com/400x500/1e293b/ffffff?text=POCO%20M6%20Pro",
     "pricePKR": 347000,
     "oldPrice": null,
     "ramOptions": [
@@ -843,7 +843,7 @@
     "slug": "vivo-x100-pro-vivo",
     "brand": "Vivo",
     "name": "Vivo X100 Pro",
-    "imageUrl": "https://placehold.co/400x500/1e293b/ffffff?text=Vivo%20X100%20Pro",
+    "imageUrl": "https://via.placeholder.com/400x500/1e293b/ffffff?text=Vivo%20X100%20Pro",
     "pricePKR": 138000,
     "oldPrice": 159000,
     "ramOptions": [
@@ -874,7 +874,7 @@
     "slug": "vivo-x100-vivo",
     "brand": "Vivo",
     "name": "Vivo X100",
-    "imageUrl": "https://placehold.co/400x500/1e293b/ffffff?text=Vivo%20X100",
+    "imageUrl": "https://via.placeholder.com/400x500/1e293b/ffffff?text=Vivo%20X100",
     "pricePKR": 73000,
     "oldPrice": null,
     "ramOptions": [
@@ -905,7 +905,7 @@
     "slug": "vivo-v30-pro-vivo",
     "brand": "Vivo",
     "name": "Vivo V30 Pro",
-    "imageUrl": "https://placehold.co/400x500/1e293b/ffffff?text=Vivo%20V30%20Pro",
+    "imageUrl": "https://via.placeholder.com/400x500/1e293b/ffffff?text=Vivo%20V30%20Pro",
     "pricePKR": 191000,
     "oldPrice": null,
     "ramOptions": [
@@ -938,7 +938,7 @@
     "slug": "vivo-v30-vivo",
     "brand": "Vivo",
     "name": "Vivo V30",
-    "imageUrl": "https://placehold.co/400x500/1e293b/ffffff?text=Vivo%20V30",
+    "imageUrl": "https://via.placeholder.com/400x500/1e293b/ffffff?text=Vivo%20V30",
     "pricePKR": 249000,
     "oldPrice": null,
     "ramOptions": [
@@ -970,7 +970,7 @@
     "slug": "vivo-y100-vivo",
     "brand": "Vivo",
     "name": "Vivo Y100",
-    "imageUrl": "https://placehold.co/400x500/1e293b/ffffff?text=Vivo%20Y100",
+    "imageUrl": "https://via.placeholder.com/400x500/1e293b/ffffff?text=Vivo%20Y100",
     "pricePKR": 212000,
     "oldPrice": 244000,
     "ramOptions": [
@@ -1001,7 +1001,7 @@
     "slug": "vivo-y27-vivo",
     "brand": "Vivo",
     "name": "Vivo Y27",
-    "imageUrl": "https://placehold.co/400x500/1e293b/ffffff?text=Vivo%20Y27",
+    "imageUrl": "https://via.placeholder.com/400x500/1e293b/ffffff?text=Vivo%20Y27",
     "pricePKR": 491000,
     "oldPrice": null,
     "ramOptions": [
@@ -1035,7 +1035,7 @@
     "slug": "vivo-y21-vivo",
     "brand": "Vivo",
     "name": "Vivo Y21",
-    "imageUrl": "https://placehold.co/400x500/1e293b/ffffff?text=Vivo%20Y21",
+    "imageUrl": "https://via.placeholder.com/400x500/1e293b/ffffff?text=Vivo%20Y21",
     "pricePKR": 95000,
     "oldPrice": null,
     "ramOptions": [
@@ -1068,7 +1068,7 @@
     "slug": "oppo-find-x7-ultra-oppo",
     "brand": "Oppo",
     "name": "Oppo Find X7 Ultra",
-    "imageUrl": "https://placehold.co/400x500/1e293b/ffffff?text=Oppo%20Find%20X7%20Ultra",
+    "imageUrl": "https://via.placeholder.com/400x500/1e293b/ffffff?text=Oppo%20Find%20X7%20Ultra",
     "pricePKR": 404000,
     "oldPrice": 465000,
     "ramOptions": [
@@ -1098,7 +1098,7 @@
     "slug": "oppo-find-x7-oppo",
     "brand": "Oppo",
     "name": "Oppo Find X7",
-    "imageUrl": "https://placehold.co/400x500/1e293b/ffffff?text=Oppo%20Find%20X7",
+    "imageUrl": "https://via.placeholder.com/400x500/1e293b/ffffff?text=Oppo%20Find%20X7",
     "pricePKR": 322000,
     "oldPrice": null,
     "ramOptions": [
@@ -1128,7 +1128,7 @@
     "slug": "oppo-reno-11-pro-oppo",
     "brand": "Oppo",
     "name": "Oppo Reno 11 Pro",
-    "imageUrl": "https://placehold.co/400x500/1e293b/ffffff?text=Oppo%20Reno%2011%20Pro",
+    "imageUrl": "https://via.placeholder.com/400x500/1e293b/ffffff?text=Oppo%20Reno%2011%20Pro",
     "pricePKR": 147000,
     "oldPrice": 169000,
     "ramOptions": [
@@ -1161,7 +1161,7 @@
     "slug": "oppo-reno-11-oppo",
     "brand": "Oppo",
     "name": "Oppo Reno 11",
-    "imageUrl": "https://placehold.co/400x500/1e293b/ffffff?text=Oppo%20Reno%2011",
+    "imageUrl": "https://via.placeholder.com/400x500/1e293b/ffffff?text=Oppo%20Reno%2011",
     "pricePKR": 301000,
     "oldPrice": 346000,
     "ramOptions": [
@@ -1192,7 +1192,7 @@
     "slug": "oppo-a79-oppo",
     "brand": "Oppo",
     "name": "Oppo A79",
-    "imageUrl": "https://placehold.co/400x500/1e293b/ffffff?text=Oppo%20A79",
+    "imageUrl": "https://via.placeholder.com/400x500/1e293b/ffffff?text=Oppo%20A79",
     "pricePKR": 482000,
     "oldPrice": null,
     "ramOptions": [
@@ -1222,7 +1222,7 @@
     "slug": "oppo-a59-oppo",
     "brand": "Oppo",
     "name": "Oppo A59",
-    "imageUrl": "https://placehold.co/400x500/1e293b/ffffff?text=Oppo%20A59",
+    "imageUrl": "https://via.placeholder.com/400x500/1e293b/ffffff?text=Oppo%20A59",
     "pricePKR": 72000,
     "oldPrice": null,
     "ramOptions": [
@@ -1251,7 +1251,7 @@
     "slug": "oppo-a18-oppo",
     "brand": "Oppo",
     "name": "Oppo A18",
-    "imageUrl": "https://placehold.co/400x500/1e293b/ffffff?text=Oppo%20A18",
+    "imageUrl": "https://via.placeholder.com/400x500/1e293b/ffffff?text=Oppo%20A18",
     "pricePKR": 133000,
     "oldPrice": null,
     "ramOptions": [
@@ -1284,7 +1284,7 @@
     "slug": "realme-gt5-pro-realme",
     "brand": "Realme",
     "name": "Realme GT5 Pro",
-    "imageUrl": "https://placehold.co/400x500/1e293b/ffffff?text=Realme%20GT5%20Pro",
+    "imageUrl": "https://via.placeholder.com/400x500/1e293b/ffffff?text=Realme%20GT5%20Pro",
     "pricePKR": 105000,
     "oldPrice": 121000,
     "ramOptions": [
@@ -1315,7 +1315,7 @@
     "slug": "realme-12-pro-realme",
     "brand": "Realme",
     "name": "Realme 12 Pro+",
-    "imageUrl": "https://placehold.co/400x500/1e293b/ffffff?text=Realme%2012%20Pro%2B",
+    "imageUrl": "https://via.placeholder.com/400x500/1e293b/ffffff?text=Realme%2012%20Pro%2B",
     "pricePKR": 401000,
     "oldPrice": null,
     "ramOptions": [
@@ -1347,7 +1347,7 @@
     "slug": "realme-12-realme",
     "brand": "Realme",
     "name": "Realme 12",
-    "imageUrl": "https://placehold.co/400x500/1e293b/ffffff?text=Realme%2012",
+    "imageUrl": "https://via.placeholder.com/400x500/1e293b/ffffff?text=Realme%2012",
     "pricePKR": 256000,
     "oldPrice": 294000,
     "ramOptions": [
@@ -1379,7 +1379,7 @@
     "slug": "realme-c67-realme",
     "brand": "Realme",
     "name": "Realme C67",
-    "imageUrl": "https://placehold.co/400x500/1e293b/ffffff?text=Realme%20C67",
+    "imageUrl": "https://via.placeholder.com/400x500/1e293b/ffffff?text=Realme%20C67",
     "pricePKR": 112000,
     "oldPrice": 129000,
     "ramOptions": [
@@ -1412,7 +1412,7 @@
     "slug": "realme-c55-realme",
     "brand": "Realme",
     "name": "Realme C55",
-    "imageUrl": "https://placehold.co/400x500/1e293b/ffffff?text=Realme%20C55",
+    "imageUrl": "https://via.placeholder.com/400x500/1e293b/ffffff?text=Realme%20C55",
     "pricePKR": 295000,
     "oldPrice": 339000,
     "ramOptions": [
@@ -1443,7 +1443,7 @@
     "slug": "realme-narzo-60x-realme",
     "brand": "Realme",
     "name": "Realme Narzo 60x",
-    "imageUrl": "https://placehold.co/400x500/1e293b/ffffff?text=Realme%20Narzo%2060x",
+    "imageUrl": "https://via.placeholder.com/400x500/1e293b/ffffff?text=Realme%20Narzo%2060x",
     "pricePKR": 247000,
     "oldPrice": null,
     "ramOptions": [
@@ -1477,7 +1477,7 @@
     "slug": "infinix-gt-20-pro-infinix",
     "brand": "Infinix",
     "name": "Infinix GT 20 Pro",
-    "imageUrl": "https://placehold.co/400x500/1e293b/ffffff?text=Infinix%20GT%2020%20Pro",
+    "imageUrl": "https://via.placeholder.com/400x500/1e293b/ffffff?text=Infinix%20GT%2020%20Pro",
     "pricePKR": 182000,
     "oldPrice": null,
     "ramOptions": [
@@ -1509,7 +1509,7 @@
     "slug": "infinix-zero-30-infinix",
     "brand": "Infinix",
     "name": "Infinix Zero 30",
-    "imageUrl": "https://placehold.co/400x500/1e293b/ffffff?text=Infinix%20Zero%2030",
+    "imageUrl": "https://via.placeholder.com/400x500/1e293b/ffffff?text=Infinix%20Zero%2030",
     "pricePKR": 135000,
     "oldPrice": null,
     "ramOptions": [
@@ -1540,7 +1540,7 @@
     "slug": "infinix-note-40-pro-infinix",
     "brand": "Infinix",
     "name": "Infinix Note 40 Pro",
-    "imageUrl": "https://placehold.co/400x500/1e293b/ffffff?text=Infinix%20Note%2040%20Pro",
+    "imageUrl": "https://via.placeholder.com/400x500/1e293b/ffffff?text=Infinix%20Note%2040%20Pro",
     "pricePKR": 74000,
     "oldPrice": null,
     "ramOptions": [
@@ -1574,7 +1574,7 @@
     "slug": "infinix-hot-40i-infinix",
     "brand": "Infinix",
     "name": "Infinix Hot 40i",
-    "imageUrl": "https://placehold.co/400x500/1e293b/ffffff?text=Infinix%20Hot%2040i",
+    "imageUrl": "https://via.placeholder.com/400x500/1e293b/ffffff?text=Infinix%20Hot%2040i",
     "pricePKR": 338000,
     "oldPrice": null,
     "ramOptions": [
@@ -1608,7 +1608,7 @@
     "slug": "infinix-smart-8-infinix",
     "brand": "Infinix",
     "name": "Infinix Smart 8",
-    "imageUrl": "https://placehold.co/400x500/1e293b/ffffff?text=Infinix%20Smart%208",
+    "imageUrl": "https://via.placeholder.com/400x500/1e293b/ffffff?text=Infinix%20Smart%208",
     "pricePKR": 428000,
     "oldPrice": null,
     "ramOptions": [
@@ -1639,7 +1639,7 @@
     "slug": "tecno-phantom-v-fold-tecno",
     "brand": "Tecno",
     "name": "Tecno Phantom V Fold",
-    "imageUrl": "https://placehold.co/400x500/1e293b/ffffff?text=Tecno%20Phantom%20V%20Fold",
+    "imageUrl": "https://via.placeholder.com/400x500/1e293b/ffffff?text=Tecno%20Phantom%20V%20Fold",
     "pricePKR": 208000,
     "oldPrice": null,
     "ramOptions": [
@@ -1672,7 +1672,7 @@
     "slug": "tecno-camon-30-premier-tecno",
     "brand": "Tecno",
     "name": "Tecno Camon 30 Premier",
-    "imageUrl": "https://placehold.co/400x500/1e293b/ffffff?text=Tecno%20Camon%2030%20Premier",
+    "imageUrl": "https://via.placeholder.com/400x500/1e293b/ffffff?text=Tecno%20Camon%2030%20Premier",
     "pricePKR": 458000,
     "oldPrice": 527000,
     "ramOptions": [
@@ -1703,7 +1703,7 @@
     "slug": "tecno-camon-30-tecno",
     "brand": "Tecno",
     "name": "Tecno Camon 30",
-    "imageUrl": "https://placehold.co/400x500/1e293b/ffffff?text=Tecno%20Camon%2030",
+    "imageUrl": "https://via.placeholder.com/400x500/1e293b/ffffff?text=Tecno%20Camon%2030",
     "pricePKR": 165000,
     "oldPrice": 190000,
     "ramOptions": [
@@ -1737,7 +1737,7 @@
     "slug": "tecno-spark-20-pro-tecno",
     "brand": "Tecno",
     "name": "Tecno Spark 20 Pro",
-    "imageUrl": "https://placehold.co/400x500/1e293b/ffffff?text=Tecno%20Spark%2020%20Pro",
+    "imageUrl": "https://via.placeholder.com/400x500/1e293b/ffffff?text=Tecno%20Spark%2020%20Pro",
     "pricePKR": 408000,
     "oldPrice": null,
     "ramOptions": [
@@ -1770,7 +1770,7 @@
     "slug": "tecno-spark-20-tecno",
     "brand": "Tecno",
     "name": "Tecno Spark 20",
-    "imageUrl": "https://placehold.co/400x500/1e293b/ffffff?text=Tecno%20Spark%2020",
+    "imageUrl": "https://via.placeholder.com/400x500/1e293b/ffffff?text=Tecno%20Spark%2020",
     "pricePKR": 222000,
     "oldPrice": null,
     "ramOptions": [
@@ -1804,7 +1804,7 @@
     "slug": "oneplus-12-oneplus",
     "brand": "OnePlus",
     "name": "OnePlus 12",
-    "imageUrl": "https://placehold.co/400x500/1e293b/ffffff?text=OnePlus%2012",
+    "imageUrl": "https://via.placeholder.com/400x500/1e293b/ffffff?text=OnePlus%2012",
     "pricePKR": 321000,
     "oldPrice": null,
     "ramOptions": [
@@ -1835,7 +1835,7 @@
     "slug": "oneplus-12r-oneplus",
     "brand": "OnePlus",
     "name": "OnePlus 12R",
-    "imageUrl": "https://placehold.co/400x500/1e293b/ffffff?text=OnePlus%2012R",
+    "imageUrl": "https://via.placeholder.com/400x500/1e293b/ffffff?text=OnePlus%2012R",
     "pricePKR": 321000,
     "oldPrice": null,
     "ramOptions": [
@@ -1867,7 +1867,7 @@
     "slug": "oneplus-nord-3-oneplus",
     "brand": "OnePlus",
     "name": "OnePlus Nord 3",
-    "imageUrl": "https://placehold.co/400x500/1e293b/ffffff?text=OnePlus%20Nord%203",
+    "imageUrl": "https://via.placeholder.com/400x500/1e293b/ffffff?text=OnePlus%20Nord%203",
     "pricePKR": 320000,
     "oldPrice": 368000,
     "ramOptions": [
@@ -1897,7 +1897,7 @@
     "slug": "oneplus-nord-ce-3-oneplus",
     "brand": "OnePlus",
     "name": "OnePlus Nord CE 3",
-    "imageUrl": "https://placehold.co/400x500/1e293b/ffffff?text=OnePlus%20Nord%20CE%203",
+    "imageUrl": "https://via.placeholder.com/400x500/1e293b/ffffff?text=OnePlus%20Nord%20CE%203",
     "pricePKR": 84000,
     "oldPrice": 97000,
     "ramOptions": [
@@ -1927,7 +1927,7 @@
     "slug": "oneplus-11-oneplus",
     "brand": "OnePlus",
     "name": "OnePlus 11",
-    "imageUrl": "https://placehold.co/400x500/1e293b/ffffff?text=OnePlus%2011",
+    "imageUrl": "https://via.placeholder.com/400x500/1e293b/ffffff?text=OnePlus%2011",
     "pricePKR": 20000,
     "oldPrice": 23000,
     "ramOptions": [
@@ -1960,7 +1960,7 @@
     "slug": "pixel-8-pro-google-pixel",
     "brand": "Google Pixel",
     "name": "Pixel 8 Pro",
-    "imageUrl": "https://placehold.co/400x500/1e293b/ffffff?text=Pixel%208%20Pro",
+    "imageUrl": "https://via.placeholder.com/400x500/1e293b/ffffff?text=Pixel%208%20Pro",
     "pricePKR": 354000,
     "oldPrice": null,
     "ramOptions": [
@@ -1994,7 +1994,7 @@
     "slug": "pixel-8-google-pixel",
     "brand": "Google Pixel",
     "name": "Pixel 8",
-    "imageUrl": "https://placehold.co/400x500/1e293b/ffffff?text=Pixel%208",
+    "imageUrl": "https://via.placeholder.com/400x500/1e293b/ffffff?text=Pixel%208",
     "pricePKR": 421000,
     "oldPrice": null,
     "ramOptions": [
@@ -2027,7 +2027,7 @@
     "slug": "pixel-7a-google-pixel",
     "brand": "Google Pixel",
     "name": "Pixel 7a",
-    "imageUrl": "https://placehold.co/400x500/1e293b/ffffff?text=Pixel%207a",
+    "imageUrl": "https://via.placeholder.com/400x500/1e293b/ffffff?text=Pixel%207a",
     "pricePKR": 274000,
     "oldPrice": null,
     "ramOptions": [
@@ -2059,7 +2059,7 @@
     "slug": "pixel-7-pro-google-pixel",
     "brand": "Google Pixel",
     "name": "Pixel 7 Pro",
-    "imageUrl": "https://placehold.co/400x500/1e293b/ffffff?text=Pixel%207%20Pro",
+    "imageUrl": "https://via.placeholder.com/400x500/1e293b/ffffff?text=Pixel%207%20Pro",
     "pricePKR": 366000,
     "oldPrice": 421000,
     "ramOptions": [
@@ -2092,7 +2092,7 @@
     "slug": "pixel-7-google-pixel",
     "brand": "Google Pixel",
     "name": "Pixel 7",
-    "imageUrl": "https://placehold.co/400x500/1e293b/ffffff?text=Pixel%207",
+    "imageUrl": "https://via.placeholder.com/400x500/1e293b/ffffff?text=Pixel%207",
     "pricePKR": 297000,
     "oldPrice": 342000,
     "ramOptions": [
@@ -2124,7 +2124,7 @@
     "slug": "mate-60-pro-huawei",
     "brand": "Huawei",
     "name": "Mate 60 Pro",
-    "imageUrl": "https://placehold.co/400x500/1e293b/ffffff?text=Mate%2060%20Pro",
+    "imageUrl": "https://via.placeholder.com/400x500/1e293b/ffffff?text=Mate%2060%20Pro",
     "pricePKR": 30000,
     "oldPrice": null,
     "ramOptions": [
@@ -2156,7 +2156,7 @@
     "slug": "p60-pro-huawei",
     "brand": "Huawei",
     "name": "P60 Pro",
-    "imageUrl": "https://placehold.co/400x500/1e293b/ffffff?text=P60%20Pro",
+    "imageUrl": "https://via.placeholder.com/400x500/1e293b/ffffff?text=P60%20Pro",
     "pricePKR": 360000,
     "oldPrice": 414000,
     "ramOptions": [
@@ -2188,7 +2188,7 @@
     "slug": "nova-12-huawei",
     "brand": "Huawei",
     "name": "Nova 12",
-    "imageUrl": "https://placehold.co/400x500/1e293b/ffffff?text=Nova%2012",
+    "imageUrl": "https://via.placeholder.com/400x500/1e293b/ffffff?text=Nova%2012",
     "pricePKR": 222000,
     "oldPrice": 255000,
     "ramOptions": [
@@ -2222,7 +2222,7 @@
     "slug": "nova-11-huawei",
     "brand": "Huawei",
     "name": "Nova 11",
-    "imageUrl": "https://placehold.co/400x500/1e293b/ffffff?text=Nova%2011",
+    "imageUrl": "https://via.placeholder.com/400x500/1e293b/ffffff?text=Nova%2011",
     "pricePKR": 246000,
     "oldPrice": 283000,
     "ramOptions": [
@@ -2255,7 +2255,7 @@
     "slug": "y9a-huawei",
     "brand": "Huawei",
     "name": "Y9a",
-    "imageUrl": "https://placehold.co/400x500/1e293b/ffffff?text=Y9a",
+    "imageUrl": "https://via.placeholder.com/400x500/1e293b/ffffff?text=Y9a",
     "pricePKR": 354000,
     "oldPrice": 407000,
     "ramOptions": [
