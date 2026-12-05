@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PhonePrice.pk — Saudi Arabia's Best Phone Prices</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <nav class="glass-nav">
+    <div class="nav-container">
+      <div class="logo">PhonePrice.<span class="logo-sa">sa</span></div>
+      <div class="nav-center">
+        <input type="text" id="search" placeholder="Search phones..." class="search-input">
+        <button class="nav-btn compare-btn">Compare</button>
+      </div>
+      <div class="nav-right">
+        <button class="nav-btn theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <span class="theme-icon">☀️</span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-content">
+      <h1 class="hero-title">Saudi Arabia's Best Phone Prices</h1>
+      <p class="hero-subtitle">Compare latest phones across all brands at the lowest prices.</p>
+      <div class="hero-search">
+        <input type="text" id="heroSearch" placeholder="Search phones by name or brand..." class="search-input hero-search-input">
+      </div>
+    </div>
+  </header>
+
+  <div class="filters-container">
+    <div class="filter-chip-group">
+      <button class="filter-chip active" data-filter="brand" data-value="All">All Brands</button>
+      <button class="filter-chip" data-filter="brand" data-value="Apple">Apple</button>
+      <button class="filter-chip" data-filter="brand" data-value="Samsung">Samsung</button>
+      <button class="filter-chip" data-filter="brand" data-value="Xiaomi">Xiaomi</button>
+      <button class="filter-chip" data-filter="brand" data-value="Vivo">Vivo</button>
+      <button class="filter-chip" data-filter="brand" data-value="Oppo">Oppo</button>
+      <button class="filter-chip" data-filter="brand" data-value="Realme">Realme</button>
+      <button class="filter-chip" data-filter="brand" data-value="Infinix">Infinix</button>
+      <button class="filter-chip" data-filter="brand" data-value="Tecno">Tecno</button>
+      <button class="filter-chip" data-filter="brand" data-value="OnePlus">OnePlus</button>
+      <button class="filter-chip" data-filter="brand" data-value="Google Pixel">Google Pixel</button>
+      <button class="filter-chip" data-filter="brand" data-value="Huawei">Huawei</button>
+      <button class="filter-chip" data-filter="price" data-value="under50">Under 50k</button>
+      <button class="filter-chip" data-filter="price" data-value="50-100k">50k-100k</button>
+      <button class="filter-chip" data-filter="ram" data-value="8">8GB+ RAM</button>
+      <button class="filter-chip" data-filter="storage" data-value="256">256GB+</button>
+    </div>
+
+    <div class="price-sort-row">
+      <div class="price-range-box">
+        <label>Price Range</label>
+        <input type="number" id="minPrice" placeholder="0" min="0">
+        <span>to</span>
+        <input type="number" id="maxPrice" placeholder="500000" min="0">
+      </div>
+      <div class="sort-box">
+        <label>Sort By</label>
+        <select id="sort">
+          <option value="latest">Latest</option>
+          <option value="priceAsc">Price Low to High</option>
+          <option value="priceDesc">Price High to Low</option>
+          <option value="popular">Most Popular</option>
+        </select>
+      </div>
+    </div>
+  </div>
+
+  <div class="ram-storage-chips">
+    <button class="ram-chip active" data-ram="0">All RAM</button>
+    <button class="ram-chip" data-ram="4">4GB</button>
+    <button class="ram-chip" data-ram="6">6GB</button>
+    <button class="ram-chip" data-ram="8">8GB</button>
+    <button class="ram-chip" data-ram="12">12GB</button>
+    <button class="storage-chip active" data-storage="0">All Storage</button>
+    <button class="storage-chip" data-storage="64">64GB</button>
+    <button class="storage-chip" data-storage="128">128GB</button>
+    <button class="storage-chip" data-storage="256">256GB</button>
+    <button class="storage-chip" data-storage="512">512GB</button>
+  </div>
+
+  <div class="phone-count">
+    All Phones <span id="phoneCount">(71)</span>
+  </div>
+
+  <div class="phone-grid" id="phoneGrid"></div>
+
+  <div class="pagination" id="pagination"></div>
+
+  <section class="featured-section">
+    <h2 class="section-title">Featured</h2>
+    <div class="phone-grid small-grid" id="featuredGrid"></div>
+  </section>
+
+  <section class="featured-section">
+    <h2 class="section-title">Most Famous / Trending</h2>
+    <div class="phone-grid small-grid" id="famousGrid"></div>
+  </section>
+
+  <section class="featured-section">
+    <h2 class="section-title">Best Under 50k</h2>
+    <div class="phone-grid small-grid" id="under50Grid"></div>
+  </section>
+
+  <section class="featured-section">
+    <h2 class="section-title">Flagship Phones</h2>
+    <div class="phone-grid small-grid" id="flagshipGrid"></div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="footer-content">
+      <div class="footer-brand">
+        <div class="logo">PhonePrice.<span class="logo-sa">sa</span></div>
+        <p class="footer-tagline">Compare latest phones across all brands at the lowest prices.</p>
+      </div>
+      <div class="footer-links">
+        <div class="footer-group">
+          <h4>Brands</h4>
+          <ul>
+            <li>Samsung</li><li>Apple</li><li>Xiaomi</li><li>Vivo</li><li>Oppo</li><li>Realme</li><li>Infinix</li><li>Tecno</li><li>OnePlus</li><li>Google Pixel</li><li>Huawei</li>
+          </ul>
+        </div>
+        <div class="footer-group">
+          <h4>Company</h4>
+          <ul>
+            <li>About Us</li><li>Contact</li><li>Privacy Policy</li><li>Terms of Service</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-disclaimer">
+        <p>Prices shown are indicative and may vary by region and retailer. Please verify with local stores before purchase.</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; <span id="year">2026</span> PhonePrice.sa — Saudi Arabia's Trusted Phone Price Comparison Site.
+    </div>
+  </footer>
+
+  <div class="floating-compare" id="floatingCompare">
+    <button class="compare-open" id="compareOpen">📊 Compare (0)</button>
+    <div class="compare-panel" id="comparePanel">
+      <div class="compare-header">
+        <h3>Compare Phones</h3>
+        <button class="compare-close" id="compareClose">×</button>
+      </div>
+      <div class="compare-list" id="compareList">Select up to 3 phones to compare.</div>
+      <div class="compare-actions">
+        <button class="btn-clear" id="compareClear">Clear All</button>
+        <button class="btn-go" id="compareGo">Go to Compare</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-overlay" id="phoneModal">
+    <div class="modal-box">
+      <button class="modal-close" id="modalClose">×</button>
+      <div class="modal-content" id="modalContent"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast">Phone added to favorites</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
